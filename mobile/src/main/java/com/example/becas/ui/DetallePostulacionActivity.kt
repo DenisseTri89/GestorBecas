@@ -49,7 +49,7 @@ class DetallePostulacionActivity : AppCompatActivity() {
             if (todosCumplen) {
                 enviarResultado("Aprobada")
             } else {
-                Toast.makeText(this, "No todos los requisitos están cumplidos", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, "No todos los requisitos han sido cumplidos", Toast.LENGTH_SHORT).show()
             }
         }
 
